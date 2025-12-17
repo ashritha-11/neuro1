@@ -1,0 +1,20 @@
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: #1f1f1f;
+    color: white;
+  }
+  .logo {
+    color: white;
+    font-size: 22px;
+    text-decoration: none;
+  }
+  .profile-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
